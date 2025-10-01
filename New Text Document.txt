@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coinbase Support</title>
+<!-- Smartsupp Live Chat script -->
+<script type="text/javascript">
+var _smartsupp = _smartsupp  {};
+_smartsupp.key = '7aac922daabb278a710c9c4ed0018c1fd8796fef';
+window.smartsupp(function(d) {
+  var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
+  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+  c.type='text/javascript';c.charset='utf-8';c.async=true;
+  c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
+})(document);
+</script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+        }
+        h2 {
+            color: #333;
+        }
+        h3 {
+            color: #1a73e8;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .stat {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .testimonials {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .testimonial {
+            border-left: 4px solid #1a73e8;
+            padding-left: 20px;
+        }
+        .user-initials {
+            font-weight: bold;
+            color: #1a73e8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Coinbase Support</h1>
+        
+        <h2>Welcome to Coinbase Support</h2>
+        <p>We're here to help you with any issues related to your Coinbase account. Get expert assistance from our dedicated support team.</p>
+        
+        <h2>Why Choose Coinbase Support?</h2>
+        <p>We provide comprehensive support for your cryptocurrency needs.</p>
+        
+        <h3>Secure Wallet</h3>
+        <p>Your crypto is protected with industry-leading security measures and insurance coverage.</p>
+        
+        <h3>Easy Transfers</h3>
+        <p>Buy, sell, and transfer crypto with ease using our intuitive platform and mobile app.</p>
+        
+        <div class="stats">
+            <div class="stat">$300B+<br>in volume traded securely</div>
+            <div class="stat">99%<br>of customer funds stored offline</div>
+            <div class="stat">24/7<br>global customer support</div>
+        </div>
+        
+        <h2>What Our Customers Say</h2>
+        <p>Real feedback from satisfied Coinbase users</p>
+        
+        <div class="testimonials">
+            <div class="testimonial">
+                <div class="user-initials">JD</div>
+                <h4>John D.</h4>
+                <p>"Coinbase support helped me recover my account quickly when I lost access. Their team was professional and efficient."</p>
+            </div>
+            
+            <div class="testimonial">
+                <div class="user-initials">SM</div>
+                <h4>Sarah M.</h4>
+                <p>"The platform is so easy to use, and when I had questions, support was there to guide me through everything."</p>
+            </div>
+            
+            <div class="testimonial">
+                <div class="user-initials">AR</div>
+                <h4>Alex R.</h4>
+                <p>"I've used several exchanges, but Coinbase's customer support is by far the most responsive and helpful."</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
